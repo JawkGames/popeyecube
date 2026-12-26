@@ -14,7 +14,7 @@ export const AD_CONFIG = {
 };
 
 export const C = {
-  surum: '0.01',
+  surum: '0.02',
   W: 1280,
   H: 720,
   rows: 7, // piramit kat sayısı

@@ -24,4 +24,5 @@ AdMob'da uygulama "mağazada değil" olarak açıldı; Play'e çıkınca mağaza
 - Klavye: ←/Q/W sol-üst, ↑/E sağ-üst, ↓/A/Z/S sol-alt, →/D/C sağ-alt; O tam ekran; P/Esc duraklat.
 
 ## Sürüm geçmişi
+- v0.02 (2026-12-26): tarayıcıda (raw.githack) ana ekranda kalma düzeltildi: test sunucusu görselleri başka kökenden verdiği için tuval kirleniyor, sahne açılmıyordu; sprite sayfaları artık CORS ile (`crossOrigin`) yükleniyor.
 - v0.01 (2026-12-26): ilk sürüm. Görseller ChatGPT ile üretildi (Popeye sayfası, düşman/eşya sayfası, kapak manzarası); logo kodla.
