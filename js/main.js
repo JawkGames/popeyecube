@@ -203,7 +203,11 @@ function display(state) {
           (native ? '▶  ' : '') + t('continue'),
           async () => {
             busy = true;
-            const ok = await ads.showRewarded();
+            // ödüllü reklam hazır değilse ödüllü geçiş reklamı denenir
+            const ok =
+              native && !ads.ready.rewarded && ads.ready.rewardedInterstitial
+                ? await ads.showRewardedInterstitial()
+                : await ads.showRewarded();
             busy = false;
             if (ok) {
               scene.continueGame();

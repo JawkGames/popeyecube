@@ -4,10 +4,10 @@ export const DEFAULT_SETTINGS = { lang: deviceLanguage(), musicOff: false, muted
 
 // AdMob kimlikleri (tek merkez). appId Android manifestine scripts/hazirla.js ile yazılır.
 export const AD_CONFIG = {
-  appId: '',
-  interstitialId: '',
-  rewardedId: '',
-  rewardedInterstitialId: '',
+  appId: 'ca-app-pub-7983529419004158~2210797458',
+  interstitialId: 'ca-app-pub-7983529419004158/6780597854',
+  rewardedId: 'ca-app-pub-7983529419004158/4802824289',
+  rewardedInterstitialId: 'ca-app-pub-7983529419004158/4411942047',
   isTestMode: false,
   interstitialCooldown: 100, // sn: iki geçiş reklamı arası en az
   afterRewardQuiet: 60, // sn: ödüllü reklamdan sonra geçiş reklamı yok

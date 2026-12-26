@@ -9,6 +9,16 @@ Tür: klasik izometrik küp piramidi oyunu. Popeye 7 katlı piramitte çapraz z�
 - Piramitten düşmek can götürür. 8000 puanda bir +1 can. Oyun bitince bir kez ödüllü reklamla devam (+1 can).
 - Reklam: bölüm sonu geçiş reklamı (en az 100 sn arayla), devam için ödüllü reklam. Tarayıcıda reklam yok.
 
+## AdMob (ana yayıncı hesabı pub-7983529419004158)
+| Birim | Kimlik |
+|---|---|
+| Uygulama (Android) | ca-app-pub-7983529419004158~2210797458 |
+| Geçiş | ca-app-pub-7983529419004158/6780597854 |
+| Ödüllü | ca-app-pub-7983529419004158/4802824289 |
+| Ödüllü geçiş | ca-app-pub-7983529419004158/4411942047 |
+Ödüllü: oyun bitince devam (+1 can). Ödüllü hazır değilse ödüllü geçiş gösterilir. Geçiş: bölüm sonu.
+AdMob'da uygulama "mağazada değil" olarak açıldı; Play'e çıkınca mağaza bağlanmalı ve app-ads.txt doğrulanmalı.
+
 ## Kontroller
 - Dokunmatik: sol altta sol-üst / sol-alt, sağ altta sağ-üst / sağ-alt düğmeleri; sahnede Popeye'nin çevresine dokunmak da o yöne zıplatır. Basılı tutunca zıplamaya devam eder.
 - Klavye: ←/Q/W sol-üst, ↑/E sağ-üst, ↓/A/Z/S sol-alt, →/D/C sağ-alt; O tam ekran; P/Esc duraklat.
