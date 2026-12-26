@@ -328,6 +328,7 @@ async function boot() {
       ui: display,
       ready(s) {
         scene = s;
+        window.__scene = s;
         s.spec = null;
         $('tools').hidden = false;
         display('menu');

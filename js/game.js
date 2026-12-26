@@ -137,7 +137,7 @@ export class GameScene extends Phaser.Scene {
     Object.assign(h, { r: 0, c: 0, fr: 0, fc: 0, t: 0, hopping: false, dir: 3, falling: false, vy: 0, fy: 0, behind: false, ride: null, drop: 1, rest: 0, pose: null });
     if (top) h.drop = 0; // yukarıdan iniş
     this.freeze = 0;
-    this.spawnT = 1.6;
+    this.spawnT = 2.8;
     this.pirateT = this.spec.pirateDelay;
   }
 
@@ -484,8 +484,10 @@ export class GameScene extends Phaser.Scene {
     if (this.deathWhy === 'fall') this.respawn(true);
     else {
       this.p.pose = null;
+      this.p.hopping = false;
+      this.p.t = 0;
       this.freeze = 0;
-      this.spawnT = 1.6;
+      this.spawnT = 2.4;
       this.pirateT = this.spec.pirateDelay;
     }
     this.state = 'play';

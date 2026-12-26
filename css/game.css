@@ -218,15 +218,9 @@ strong {
   border: 4px solid #ffffff55;
   box-shadow: 0 6px #0005;
 }
-.dir:after {
-  content: '';
-  width: 0;
-  height: 0;
-  border: 30px solid transparent;
-  border-bottom: 46px solid #fff6d8;
-  border-top: 0;
-  filter: drop-shadow(0 3px 0 #0a1835);
+.dir svg {
   transform: rotate(var(--a));
+  filter: drop-shadow(0 3px 0 #0a1835);
 }
 #d0 {
   left: 26px;

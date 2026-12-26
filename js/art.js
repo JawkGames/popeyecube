@@ -283,7 +283,7 @@ export function drawCover(width, height, images) {
     w = sc.naturalWidth * k;
     h = sc.naturalHeight * k;
     ox = (width - w) / 2;
-    oy = (height - h) / 2;
+    oy = Math.max(height - h, Math.min(0, (height - h) * 0.15)); // üstü az kırp (Popeye'nin başı görünsün)
     g.drawImage(sc, ox, oy, w, h);
   } else {
     g.drawImage(background(width, height), 0, 0);

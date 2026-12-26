@@ -13,6 +13,10 @@
 <body>
 <main id="screen">
  <div id="board"></div>
+ <div id="loading">
+  <canvas id="cover"></canvas>
+  <canvas id="tint"></canvas>
+ </div>
  <section id="match" hidden>
   <div id="hudL">
    <label data-word="score"></label><strong id="score">0</strong>
@@ -22,10 +26,10 @@
    <label data-word="stage"></label><strong id="stage">1</strong>
    <div id="goal"><span data-word="goalShort"></span><canvas id="goalCube" width="60" height="60"></canvas></div>
   </div>
-  <button class="dir" id="d0" aria-label="Up left"></button>
-  <button class="dir" id="d2" aria-label="Down left"></button>
-  <button class="dir" id="d1" aria-label="Up right"></button>
-  <button class="dir" id="d3" aria-label="Down right"></button>
+  <button class="dir" id="d0" aria-label="Up left"><svg viewBox="0 0 50 50"><path d="M25 4L46 28H33V46H17V28H4Z" fill="#fff6d8" stroke="#0a1835" stroke-width="3" stroke-linejoin="round"/></svg></button>
+  <button class="dir" id="d2" aria-label="Down left"><svg viewBox="0 0 50 50"><path d="M25 4L46 28H33V46H17V28H4Z" fill="#fff6d8" stroke="#0a1835" stroke-width="3" stroke-linejoin="round"/></svg></button>
+  <button class="dir" id="d1" aria-label="Up right"><svg viewBox="0 0 50 50"><path d="M25 4L46 28H33V46H17V28H4Z" fill="#fff6d8" stroke="#0a1835" stroke-width="3" stroke-linejoin="round"/></svg></button>
+  <button class="dir" id="d3" aria-label="Down right"><svg viewBox="0 0 50 50"><path d="M25 4L46 28H33V46H17V28H4Z" fill="#fff6d8" stroke="#0a1835" stroke-width="3" stroke-linejoin="round"/></svg></button>
  </section>
  <section id="home" hidden>
   <div id="actions">
@@ -40,10 +44,6 @@
   <button id="full" aria-label="Fullscreen"><svg viewBox="0 0 50 50"><path d="M6 19V7H18 M32 7H44V19 M44 31V43H32 M18 43H6V31" fill="none" stroke="currentColor" stroke-width="6"/></svg></button>
  </div>
  <div id="shade" hidden><article id="panel"></article></div>
- <div id="loading">
-  <canvas id="cover"></canvas>
-  <canvas id="tint"></canvas>
- </div>
  <small id="version"></small>
 </main>
 <script src="./lib/phaser.min.js"></script>
